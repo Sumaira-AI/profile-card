@@ -6,6 +6,7 @@ body{
     font-style: Cursive;
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     font-weight: 600;
+    margin-top: 20px;
 }
 .skill{
     color:rgb(4, 4, 4);
@@ -19,26 +20,24 @@ body{
 }
 div{
     background-color: rgb(13,176,130);
-    background-position: 35px;
+    background-position: 10px;
     padding-top: 8px;
     padding-bottom:10px;
     padding-left: 15px;
     padding-right: 15px;
-    margin-top: 20px;
-    margin-bottom: 20px;
-    margin-left: 10px;
-    margin-right: 100px;
+    margin-top: 12px;
+    margin-left: 15px;
+    margin-right: 15px;
     text-align:left;
     border-radius: 10px;
     border-color: rgb(132,176,130);
     border: 5px;
     text-shadow: rgb(132, 231, 50) ;
+    height: 180px;
+    width: 300px;
     cursor: pointer;
-    transition: margin-top 1s;
 }
-.div:hover{
-    margin-top:25px ;
-}
+
 .follow{
     border-radius: 10px;
     border-width: 0.50px;
@@ -80,4 +79,14 @@ div{
     color:rgb(93,177,101) ;
     font-size:14px;
     
+}
+.profile-image{
+    margin-top:-160px;
+    margin-bottom:180px;
+    margin-left: 175px;
+    background: transparent;
+}
+img{
+    border-radius: 50px;
+    padding-left: 400;
 }
